@@ -4,8 +4,8 @@
     </head>
     <body>
         <title>My Profile</title>
-        <h1>Phatthanan</h1>
-        <h2>Mettajitsakul</h2>
+        <h1>PROFILE</h1>
+        <h2>Phatthanan Mettajitsakul</h2>
         <p>test</p>
         <div>somoh</div>
     </body>
