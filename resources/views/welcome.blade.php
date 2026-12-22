@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
+    <title>Workshop#CSS-JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Workshop#HTML-FORM</title>
+
     <link rel="stylesheet" href="{{ asset('css/mycss.css') }}">
+
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;700&family=IBM+Plex+Sans+Thai:wght@400;500;700&family=Kanit:wght@400;500;700&family=Prompt:wght@400;500;700&display=swap">
     <style>
         :root {
-            /* เปลี่ยนฟอนต์ที่บรรทัดนี้: 'Prompt', 'Kanit', 'Anuphan', 'IBM Plex Sans Thai' */
             --font: 'Anuphan', sans-serif;
             --main: #1f8a56;
         }
@@ -16,7 +19,7 @@
         body {
             margin: 0;
             min-height: 100vh;
-            display: flex;              /* จัดฟอร์มให้อยู่กลางจอ */
+            display: flex;              /* จัดให้อยู่กลางจอ */
             justify-content: center;
             align-items: center;
             padding: 24px;
