@@ -13,7 +13,7 @@
     <style>
         :root {
             --font: 'Anuphan', sans-serif;
-
+            --main: #1f8a56;
         }
         * { box-sizing: border-box; font-family: var(--font); }
         body {
