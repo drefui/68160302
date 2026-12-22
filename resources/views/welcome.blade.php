@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;700&family=IBM+Plex+Sans+Thai:wght@400;500;700&family=Kanit:wght@400;500;700&family=Prompt:wght@400;500;700&display=swap">
     <style>
         :root {
-            /* เปลี่ยนฟอนต์ที่บรรทัดนี้: 'Prompt', 'Kanit', 'Anuphan', 'IBM Plex Sans Thai' */
             --font: 'Anuphan', sans-serif;
             --main: #1f8a56;
         }
