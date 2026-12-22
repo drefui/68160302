@@ -13,10 +13,11 @@
     <style>
         :root {
             --font: 'Anuphan', sans-serif;
-            --main: #1f8a56;
+
         }
         * { box-sizing: border-box; font-family: var(--font); }
         body {
+            <div class="container">
             margin: 0;
             min-height: 100vh;
             display: flex;              /* จัดให้อยู่กลางจอ */

@@ -1,6 +1,5 @@
 /*
 file: mycss.css
 */
-h1{
-    color:aquamarine;
-}
+body { color: #1d2b24; }   /* ข้อความทั่วไป */
+h1   { color: #1f8a56; }   /* หัวข้อ */
